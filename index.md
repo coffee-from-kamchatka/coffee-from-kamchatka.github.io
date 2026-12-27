@@ -82,9 +82,9 @@
 
 ### Документация
 Мы занимаемся написанием неофицальной документации Resonite для русскоязычного сообщества.
-  - [Здесь](https://github.com/coffee-from-kamchatka/Resonite-Russian-Documentation)
+
+  - [На GitHub'е](https://github.com/coffee-from-kamchatka/Resonite-Russian-Documentation)
   - [На сайте](/docs)
-    // WIP
 
 ### И не ограничиваемся только этими проектами
 У нас их гораздо больше.
